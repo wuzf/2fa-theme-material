@@ -1,0 +1,24 @@
+{
+  "name": "2fa-theme-material",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Material Tonal（莫兰迪色韵）— Material You 莫兰迪色阶 2FA 完整前端主题",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/dev.js",
+    "test": "node scripts/test.js",
+    "test:host": "node scripts/validate-host.js",
+    "format": "prettier --write src scripts tests dev theme.config.js package.json README.md DESIGN.md NOTICE.md",
+    "format:check": "prettier --check src scripts tests dev theme.config.js package.json README.md DESIGN.md NOTICE.md"
+  },
+  "devDependencies": {
+    "fflate": "0.8.3",
+    "happy-dom": "20.14.5",
+    "prettier": "3.6.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

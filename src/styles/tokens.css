@@ -1,0 +1,155 @@
+/* Material Tonal (material-for-2fa) design tokens.
+   Default .mat-theme & [data-theme="dark"] .mat-theme match "sage" in
+   src/hostAppearance.js; the other 3 Morandi seed palettes transform all tonal
+   surfaces in both light and dark modes. */
+.mat-theme {
+  color-scheme: light;
+  --mat-surface: #fcfdf8;
+  --mat-subtle: #eff3ec;
+  --mat-hover: #e3eae0;
+  --mat-text: #191d19;
+  --mat-muted: #525c53;
+  --mat-line: #d5dfd3;
+  --mat-stroke: #859285;
+  --mat-accent: #2d6a4f;
+  --mat-accent-hover: #21533d;
+  --mat-accent-text: #ffffff;
+  --mat-selected: #d4ebe0;
+  --mat-danger: #ba1a1a;
+  --mat-danger-background: #ffdad6;
+  --mat-danger-fill: #ba1a1a;
+  --mat-danger-fill-hover: #93000a;
+  --mat-danger-text: #ffffff;
+  --mat-warning: #7d5700;
+  --mat-warning-background: #ffdea1;
+  --mat-success: #1b6d3d;
+  --mat-success-background: #d2f5dd;
+  --mat-radius: 24px;
+  --mat-control-radius: 16px;
+  --mat-font:
+    "Roboto", system-ui, -apple-system, "Segoe UI", "PingFang SC",
+    "Microsoft YaHei", sans-serif;
+  --mat-code-font:
+    "Roboto Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --mat-gap: 18px;
+  --mat-card-padding: 20px;
+  --mat-code-size: 2rem;
+  --mat-touch: 44px;
+}
+
+[data-theme="dark"] .mat-theme {
+  color-scheme: dark;
+  --mat-surface: #1d231e;
+  --mat-subtle: #121613;
+  --mat-hover: #273029;
+  --mat-text: #e2e6e1;
+  --mat-muted: #9ca89d;
+  --mat-line: #313b33;
+  --mat-stroke: #5c695e;
+  --mat-accent: #8fd4b0;
+  --mat-accent-hover: #ace3c6;
+  --mat-accent-text: #083823;
+  --mat-selected: #1f3f30;
+  --mat-danger: #ffb4ab;
+  --mat-danger-background: #531e1b;
+  --mat-danger-fill: #ffb4ab;
+  --mat-danger-fill-hover: #ffcfc9;
+  --mat-danger-text: #410002;
+  --mat-warning: #f5bf48;
+  --mat-warning-background: #3f2e04;
+  --mat-success: #85d99f;
+  --mat-success-background: #143822;
+}
+
+/* Mist blue (ocean) */
+.mat-theme[data-palette="ocean"] {
+  --mat-surface: #fafcff;
+  --mat-subtle: #edf2f8;
+  --mat-hover: #e0e8f2;
+  --mat-text: #181c22;
+  --mat-muted: #515b67;
+  --mat-line: #d2dce8;
+  --mat-stroke: #828f9e;
+  --mat-accent: #265ea8;
+  --mat-accent-hover: #1c4b87;
+  --mat-accent-text: #ffffff;
+  --mat-selected: #d6e6ff;
+}
+
+[data-theme="dark"] .mat-theme[data-palette="ocean"] {
+  --mat-surface: #1b2028;
+  --mat-subtle: #11141a;
+  --mat-hover: #252c37;
+  --mat-text: #e1e5ec;
+  --mat-muted: #9aa4b2;
+  --mat-line: #2f3744;
+  --mat-stroke: #596474;
+  --mat-accent: #94befc;
+  --mat-accent-hover: #b3d1ff;
+  --mat-accent-text: #062c5c;
+  --mat-selected: #1d3658;
+}
+
+/* Rose clay (clay) */
+.mat-theme[data-palette="clay"] {
+  --mat-surface: #fffbfa;
+  --mat-subtle: #f7efee;
+  --mat-hover: #efe3e1;
+  --mat-text: #221919;
+  --mat-muted: #675453;
+  --mat-line: #e8d6d4;
+  --mat-stroke: #9c8684;
+  --mat-accent: #984052;
+  --mat-accent-hover: #7b3140;
+  --mat-accent-text: #ffffff;
+  --mat-selected: #ffd9df;
+}
+
+[data-theme="dark"] .mat-theme[data-palette="clay"] {
+  --mat-surface: #261d1e;
+  --mat-subtle: #181213;
+  --mat-hover: #332728;
+  --mat-text: #ede0df;
+  --mat-muted: #b29c9b;
+  --mat-line: #403133;
+  --mat-stroke: #6e5a5c;
+  --mat-accent: #ffb2be;
+  --mat-accent-hover: #ffc9d1;
+  --mat-accent-text: #561123;
+  --mat-selected: #4d252f;
+}
+
+/* Warm oat (oat) */
+.mat-theme[data-palette="oat"] {
+  --mat-surface: #fffcf7;
+  --mat-subtle: #f5f0e6;
+  --mat-hover: #ebe3d5;
+  --mat-text: #201b14;
+  --mat-muted: #645b4e;
+  --mat-line: #e3d9c8;
+  --mat-stroke: #968b7a;
+  --mat-accent: #825518;
+  --mat-accent-hover: #684310;
+  --mat-accent-text: #ffffff;
+  --mat-selected: #ffdfba;
+}
+
+[data-theme="dark"] .mat-theme[data-palette="oat"] {
+  --mat-surface: #241f18;
+  --mat-subtle: #16130e;
+  --mat-hover: #302a21;
+  --mat-text: #eae2d8;
+  --mat-muted: #afa495;
+  --mat-line: #3d352a;
+  --mat-stroke: #6b6050;
+  --mat-accent: #f2bd6e;
+  --mat-accent-hover: #f8cf92;
+  --mat-accent-text: #442a00;
+  --mat-selected: #463214;
+}
+
+.mat-theme[data-density="compact"] {
+  --mat-gap: 12px;
+  --mat-card-padding: 15px;
+  --mat-code-size: 1.65rem;
+}
