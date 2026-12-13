@@ -1,5 +1,7 @@
 # Material Tonal（莫兰迪色韵）
 
+**[在线体验此主题](https://2fa-themes.pages.dev/#material-for-2fa)**
+
 为触控设计的柔和色块、大号取码按钮和底部操作栏。支持四种配色，手机、平板和桌面分别使用一、二、三列。
 
 ![浅色桌面预览](preview.webp)
